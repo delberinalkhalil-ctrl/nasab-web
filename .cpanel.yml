@@ -2,4 +2,4 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home/miraauku/nasabapp.app/
-    - /bin/cp index.html icon.png $DEPLOYPATH
+    - /bin/cp index.html icon.png privacy.html delete-account.html $DEPLOYPATH
